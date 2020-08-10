@@ -7,4 +7,4 @@
 
 ### Setup
 
-* [**DevelopersAPI**](https://github.com/lucko/LuckPerms/wiki/API)
+* [**Developers API**](https://github.com/lucko/LuckPerms/wiki/API)
