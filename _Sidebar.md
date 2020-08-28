@@ -7,7 +7,7 @@
 ### Developer API
 
 * [**Quick Start**](https://github.com/AlbeMiglio/PowerLib/wiki/Quick-Start)
-* [**Configurations**](https://github.com/AlbeMiglio/PowerLib/wiki/ConfigManager)
+* [**Configurations**](https://github.com/AlbeMiglio/PowerLib/wiki/Configurations)
 * [**Messages**](https://github.com/AlbeMiglio/PowerLib/wiki/Message)
 * [**Items**](https://github.com/AlbeMiglio/PowerLib/wiki/ItemBuilder)
 * [**Inventories**](https://github.com/AlbeMiglio/PowerLib/wiki/InventoryBuilder)
