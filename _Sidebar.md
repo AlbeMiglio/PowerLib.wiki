@@ -1,7 +1,7 @@
 ## Main Contents
 
 * [**Home**](https://github.com/AlbeMiglio/PowerLib/wiki)
-* [**Why PowerLib?**](https://github.com/AlbeMiglio/PowerLib/wiki/Why-PowerLib?)
+* [**Why PowerLib?**](https://github.com/AlbeMiglio/PowerLib/wiki/Why-PowerLib%3F)
 * [**FAQ**](https://github.com/AlbeMiglio/PowerLib/wiki/FAQ)
 
 ### Developer API
