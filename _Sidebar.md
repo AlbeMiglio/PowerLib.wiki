@@ -6,7 +6,7 @@
 
 ### Developer API
 
-* [**Quick start**](https://github.com/AlbeMiglio/PowerLib/wiki/Hook)
+* [**Quick Start**](https://github.com/AlbeMiglio/PowerLib/wiki/Hook)
 * [**Configurations**](https://github.com/AlbeMiglio/PowerLib/wiki/ConfigManager)
 * [**Messages**](https://github.com/AlbeMiglio/PowerLib/wiki/Message)
 * [**Items**](https://github.com/AlbeMiglio/PowerLib/wiki/ItemBuilder)
