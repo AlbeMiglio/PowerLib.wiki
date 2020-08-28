@@ -1,12 +1,12 @@
 ## Main Contents
 
 * [**Home**](https://github.com/AlbeMiglio/PowerLib/wiki)
-* [**Why PowerLib?**](https://github.com/AlbeMiglio/PowerLib/wiki/Why-PowerLib)
+* [**Why PowerLib?**](https://github.com/AlbeMiglio/PowerLib/wiki/Why-PowerLib?)
 * [**FAQ**](https://github.com/AlbeMiglio/PowerLib/wiki/FAQ)
 
 ### Developer API
 
-* [**Quick Start**](https://github.com/AlbeMiglio/PowerLib/wiki/Hook)
+* [**Quick Start**](https://github.com/AlbeMiglio/PowerLib/wiki/Quick-Start)
 * [**Configurations**](https://github.com/AlbeMiglio/PowerLib/wiki/ConfigManager)
 * [**Messages**](https://github.com/AlbeMiglio/PowerLib/wiki/Message)
 * [**Items**](https://github.com/AlbeMiglio/PowerLib/wiki/ItemBuilder)
