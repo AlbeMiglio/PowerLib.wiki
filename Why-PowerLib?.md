@@ -1,4 +1,3 @@
- # Why PowerLib?
 
 The project's key-word is **powerful**: it is **free**, **light-weight** and **efficient** above all. 
 Thanks to it, both **minor and major** Spigot's API sections managing will **no longer** be a problem!
