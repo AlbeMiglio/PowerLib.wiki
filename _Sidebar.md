@@ -4,7 +4,7 @@
 * [**Why PowerLib?**](https://github.com/AlbeMiglio/PowerLib/wiki/Why-PowerLib)
 * [**FAQ**](https://github.com/AlbeMiglio/PowerLib/wiki/FAQ)
 
-### Setup
+### Developer API
 
 * [**Quick start**](https://github.com/AlbeMiglio/PowerLib/wiki/Hook)
 * [**Configurations**](https://github.com/AlbeMiglio/PowerLib/wiki/ConfigManager)
