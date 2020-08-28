@@ -14,7 +14,7 @@ Before downloading and installing anything, make sure you **meet all the require
 ## Installation
 
 1. Download the `PowerLib-x.x.x.jar` file that corresponds to your platform. You can find the latest versions [here](https://github.com/AlbeMiglio/PowerLib/releases/).
-2. Navigate to your mods/plugins **directory**. This is usually either `/plugins/` or `/mods/`. Then place the PowerLib jar in this directory.
+2. Navigate to your plugins **directory**. This is usually `/plugins/`. Then place the PowerLib jar in this directory.
 3. Fully **stop** your server.
 4. **Start** your server **again**.
 
