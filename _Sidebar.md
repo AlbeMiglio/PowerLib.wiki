@@ -8,7 +8,7 @@
 
 * [**Quick Start**](https://github.com/AlbeMiglio/PowerLib/wiki/Quick-Start)
 * [**Configurations**](https://github.com/AlbeMiglio/PowerLib/wiki/Configurations)
-* [**Messages**](https://github.com/AlbeMiglio/PowerLib/wiki/Message)
+* [**Messages**](https://github.com/AlbeMiglio/PowerLib/wiki/Messages)
 * [**Items**](https://github.com/AlbeMiglio/PowerLib/wiki/ItemBuilder)
 * [**Inventories**](https://github.com/AlbeMiglio/PowerLib/wiki/InventoryBuilder)
 * [**Colors**](https://github.com/AlbeMiglio/PowerLib/wiki/ColorAPI)
