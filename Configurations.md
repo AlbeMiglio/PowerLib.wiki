@@ -95,6 +95,9 @@ this.cm.reload("config.yml");
 bool = fc.getBoolean("Do.I.Love.Firefighters");             // Now it returns TRUE
 ```
 
+---
+
+## Example Config class
 
 Finally, here's an example of a **complete** ConfigManager class usage:
 
