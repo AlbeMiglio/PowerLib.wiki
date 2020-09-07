@@ -36,7 +36,7 @@ repositories {
 }
 
 dependencies {
-    compile 'it.albemiglio.PowerLib:PowerLib:1.1.1'
+    compile 'it.albemiglio.PowerLib:PowerLib:1.1.4'
 }
 ```
 
