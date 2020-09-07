@@ -32,13 +32,14 @@ m.broadcast("permission.needed.to.receive.the.broadcast");
 
 ### Using placeholders
 
-If you want to add some custom variables or placeholders in your message, you might need to use the `Message#addPlaceHolder(String, Object)` syntax.
+If you want to add some custom variables or placeholders in your message, you might need to use the `#addPlaceHolder(String, Object)` syntax.
 Nothing but replacing a placeholder `String` with a specific `Object` chosen by yourself: pretty easy, isn't it?
 
 ```
 Message m = new Message("&cHello! My name is Alberto!").addPlaceHolder("Alberto", "Francesco");
 String myString = m.getText();    // Returns "&cHello! My name is Francesco!"
 ```
+
 ---
 
 ## Example Message Class
