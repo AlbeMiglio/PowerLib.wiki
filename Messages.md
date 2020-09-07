@@ -25,6 +25,11 @@ msg.send(Bukkit.getPlayer("Player"));
 You can easily broadcast a message with a very useful option: you can **decide** whether only people with **certain permissions** should receive it or not.
 To do it, just invoke the `#broadcast()` method or the `#broadcast(String)` method, in which the permission is expressed as String.
 
+```
+Message m = new Message("&cYo staffers, there's a cheater in KitPvP server! Go and SS it!");
+m.broadcast("permission.needed.to.receive.the.broadcast");
+```
+
 ### Using placeholders
 
 If you want to add some custom variables or placeholders in your message, you might need to use the `Message#addPlaceHolder(String, Object)` syntax.
