@@ -8,6 +8,9 @@
 
 * [**Quick Start**](https://github.com/AlbeMiglio/PowerLib/wiki/Quick-Start)
 * [**Configurations**](https://github.com/AlbeMiglio/PowerLib/wiki/Configurations)
+  * [Creating a file](https://github.com/AlbeMiglio/PowerLib/wiki/Configurations#creating-a-yml-file)
+  * [Saving a file](https://github.com/AlbeMiglio/PowerLib/wiki/Configurations#saving-a-yml-file)
+  * [Reloading a file](https://github.com/AlbeMiglio/PowerLib/wiki/Configurations#reloading-a-yml-file)
 * [**Messages**](https://github.com/AlbeMiglio/PowerLib/wiki/Messages)
 * [**Items**](https://github.com/AlbeMiglio/PowerLib/wiki/Items)
 * [**Inventories**](https://github.com/AlbeMiglio/PowerLib/wiki/Inventories)
