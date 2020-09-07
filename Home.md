@@ -22,7 +22,7 @@ ___
 
 ## Support
 
-Free support for the project is offered by AlbeMiglio, Pompiere1, and other members of the Spigot and GitHub community.
+**Free** support for the project is offered by **AlbeMiglio**, **Pompiere1**, and other members of the **Spigot** and **GitHub** community.
 If you would like support using the plugin, please seek help in the following places. (in order of preference)
 
 #### 1) :book: Wiki
