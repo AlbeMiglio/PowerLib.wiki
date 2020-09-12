@@ -32,7 +32,7 @@ The values we can modify are:
 
 - **Glowing** (You know, that cool effect on enchanted items...)  
 
-Note: **any** of these values support placeholders! The `#addPlaceHolder(String, Object)` method seen previously in the Messages section is also available here!
+Note: **any** of these values support placeholders! The `#addPlaceHolder(String, Object)` method seen previously in the [Messages](https://github.com/AlbeMiglio/PowerLib/wiki/Messages) section is also available here!
 
 ```
 ItemBuilder ib = new ItemBuilder();
