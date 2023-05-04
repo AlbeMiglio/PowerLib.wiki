@@ -5,18 +5,12 @@
 At first, we'll need to **instance** a new **ConfigManager** object. It needs the JavaPlugin instance as a parameter in the constructor. In code:
 
 ```
-ConfigManager configManager = new ConfigManager(MyPlugin.getInstance());
+ConfigManager configManager = new BukkitConfigManager(MyPlugin.getInstance()); // BungeeConfigManager for bungee, VelocityConfigManager for velocity!
 ```
 
 It should be instanced only **ONCE** per plugin; so, it needs to be stored in a local field. In code:
 
 ```
-package it.mycraft.myplugin;
-
-import it.mycraft.powerlib.config.ConfigManager;
-import org.bukkit.Bukkit;
-import org.bukkit.configuration.file.FileConfiguration;
-
 public class MyConfig {
 
     private ConfigManager cm;
@@ -26,7 +20,7 @@ public class MyConfig {
     }
 
     public void init() {
-        this.cm = new ConfigManager(MyPlugin.getInstance());
+        this.cm = new BukkitConfigManager(MyPlugin.getInstance());
     }
 }
 ```
@@ -38,29 +32,23 @@ Now we're able to use the ConfigManager class. To **create** a .yml file (e.g. c
 - using the `create(String)` method without caring about what it returns and then getting our FileConfiguration with the `get(String)` method;
 
 ```
-package it.mycraft.myplugin;
-
-import it.mycraft.powerlib.config.ConfigManager;
-import org.bukkit.Bukkit;
-import org.bukkit.configuration.file.FileConfiguration;
-
 public class MyConfig {
 
     private ConfigManager cm;
-    private FileConfiguration fileConfiguration;
+    private Configuration configuration;
 
     public MyConfig() {
         init();
     }
 
     public void init() {
-        this.cm = new ConfigManager(MyPlugin.getInstance());
-        this.cm.create("config.yml");                                      //OR: fileConfiguration = this.cm.create("config.yml");
-        this.fileConfiguration = this.cm.get("config.yml");
+        this.cm = new BukkitConfigManager(MyPlugin.getInstance());
+        this.cm.create("config.yml");                                      //OR: configuration = this.cm.create("config.yml");
+        this.configuration = this.cm.get("config.yml");
     }
 
-    public FileConfiguration getConfig() {
-        return this.fileConfiguration;
+    public Configuration getConfig() {
+        return this.configuration;
     }
 }
 ```
@@ -73,7 +61,7 @@ To save a .yml file after some edits, we just have to do what follows:
 
 ```
 // Here we get the file and edit a specific value
-FileConfiguration fc = this.cm.get("config.yml");
+Configuration fc = this.cm.get("config.yml");
 fc.set("Do.I.Love.Firefighters", false);
 
 // Then we save it back
@@ -87,10 +75,12 @@ Don't worry, **reloading is quite easy too**! The method's syntax is `#reload(St
 
 ```
 // Here we get the file before reloading and getting any edits
-FileConfiguration fc = this.cm.get("config.yml");
-boolean bool = fc.getBoolean("Do.I.Love.Firefighters");     // We edit it manually from FALSE to TRUE, actually it returns  FALSE
+Configuration fc = this.cm.get("config.yml");
+boolean bool = fc.getBoolean("Do.I.Love.Firefighters");     // currently it would return FALSE
 
+// MANUAL MODIFICATION TO FILE: We edit it manually from FALSE to TRUE
 // Then reload it and get it again
+
 this.cm.reload("config.yml");
 bool = fc.getBoolean("Do.I.Love.Firefighters");             // Now it returns TRUE
 ```
@@ -103,12 +93,6 @@ Finally, here's an example of a **complete** ConfigManager class usage:
 
 
 ```
-package it.mycraft.powerlibexample;
-
-import it.mycraft.powerlib.config.ConfigManager;
-import org.bukkit.Bukkit;
-import org.bukkit.configuration.file.FileConfiguration;
-
 public class ExampleConfigManager {
 
     private ConfigManager cm;
@@ -117,19 +101,19 @@ public class ExampleConfigManager {
      * It will use the /plugins/MyPlugin/ folder to create, save and load files
      */
     public void init() {
-        cm = new ConfigManager(Bukkit.getPluginManager().getPlugin("MyPlugin"));
+        cm = new BukkitConfigManager(MyMainClass.getInstance());
     }
 
-    public FileConfiguration createConfig() {
-        FileConfiguration config = cm.create("config.yml");
+    public Configuration createConfig() {
+        Configuration config = cm.create("config.yml");
         return config;
     }
 
-    public FileConfiguration getConfig() {
+    public Configuration getConfig() {
         return cm.get("config.yml");
     }
 
-    public void saveConfig(String config, FileConfiguration fc) {
+    public void saveConfig(String config, Configuration fc) {
         cm.save(config, fc);
     }
 
