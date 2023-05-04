@@ -1,27 +1,27 @@
 # Adding PowerLib to your project
 
-The API artifact is published to the [JitPack](https://jitpack.io/) official repository.
+The API artifact is published to the [CodeMC](https://codemc.io/) official repository.
 
 ## Maven
 
 If you're using Maven, simply add these lines to the `repositories` and `dependencies` section of your POM.
 
-````xml
-<repositories>
-    <repository>
-        <id>jitpack.io</id>
-        <url>https://jitpack.io/</url>
-    </repository>
-</repositories>
+````
+	<repositories>
+		<repository>
+                    <id>codemc-repo</id>
+                    <url>https://repo.codemc.org/repository/maven-public/</url>
+                </repository>
+	</repositories>
 
-<dependencies>
-    <dependency>
-        <groupId>it.albemiglio.PowerLib</groupId>
-        <artifactId>PowerLib</artifactId>
-        <version>1.1.1</version>
-        <scope>provided</scope>
-    </dependency>
-</dependencies>
+	<dependencies>
+	    <dependency>
+  		<groupId>it.mycraft</groupId>
+  		<artifactId>powerlib-<YOUR-PLATFORM></artifactId>
+  		<version>1.2.3</version>   #might be outdated, always check for latest version!
+		<scope>provided</scope>
+	    </dependency>
+	</dependencies>
 ````
 
 ## Gradle
@@ -31,12 +31,12 @@ If you're using Gradle, you need to add these lines to your `build.gradle` scrip
 ```gradle
 repositories {
     maven {
-        url "https://jitpack.io/"
+        url "https://repo.codemc.org/repository/maven-public/"
     }
 }
 
 dependencies {
-    compile 'it.albemiglio.PowerLib:PowerLib:1.1.4'
+    compile 'it.mycraft:powerlib-<YOUR-PLATFORM>:1.2.3'
 }
 ```
 
