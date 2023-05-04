@@ -4,14 +4,14 @@ Thanks to it, both **minor and major** Spigot's API sections managing will **no 
 
 Actually, this library is able to **facilitate** your work and manage for you about:
 
-- **Random extractions** of any Java **Object**, with both **integer and decimal probabilities** available;
+- **Random extractions** for almost any Java **Object**;
 
-- **Messages** with appropriated builders and unlimited placeholders;
+- **Messages** for all platforms, with placeholders, broadcasting options and ;
 
 - **Inventories** with appropriated builders and advanced inventory-filling methods;
 
-- **Itemstacks** with appropriated builders, **full legacy support** and unlimited placeholders for each field;
+- **Itemstacks** with smart placeholders, custom head skins and **legacy support** for 1.12< item names;
 
-- **YAML Configurations** with InputStreams, local cache savings and just ONE instance required;
+- **YAML Configurations** easy to use and available for all platforms;
 
 - More advanced APIs for **Reflection usages** on **NMS** and **OBC**;
