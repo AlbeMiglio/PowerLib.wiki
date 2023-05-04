@@ -7,21 +7,21 @@ The API artifact is published to the [CodeMC](https://codemc.io/) official repos
 If you're using Maven, simply add these lines to the `repositories` and `dependencies` section of your POM.
 
 ````
-	<repositories>
-		<repository>
-                    <id>codemc-repo</id>
-                    <url>https://repo.codemc.org/repository/maven-public/</url>
-                </repository>
-	</repositories>
+<repositories>
+    <repository>
+        <id>codemc-repo</id>
+        <url>https://repo.codemc.org/repository/maven-public/</url>
+    </repository>
+</repositories>
 
-	<dependencies>
-	    <dependency>
-  		<groupId>it.mycraft</groupId>
-  		<artifactId>powerlib-<YOUR-PLATFORM></artifactId>
-  		<version>1.2.3</version>   #might be outdated, always check for latest version!
-		<scope>provided</scope>
-	    </dependency>
-	</dependencies>
+<dependencies>
+    <dependency>
+        <groupId>it.mycraft</groupId>
+  	<artifactId>powerlib-<YOUR-PLATFORM></artifactId>
+  	<version>1.2.3</version>
+	<scope>provided</scope>
+    </dependency>
+</dependencies>
 ````
 
 ## Gradle
