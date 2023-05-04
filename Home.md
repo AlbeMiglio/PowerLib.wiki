@@ -37,7 +37,7 @@ Please take a look through the [Frequently Asked Questions](https://github.com/A
 
 You can join our guild by clicking on the following link or typing it manually into the "Join a Server" window.
 
-https://discord.gg/XuBvVG8
+https://discord.gg/UMhsCZk
 
 The community Discord Server is a great place to go if you have any unanswered questions or want to chill out and chat with fellow admins and other Spigot users.
 
