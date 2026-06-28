@@ -37,7 +37,7 @@ ItemStack sword = new ItemBuilder()
 ```
 
 Colour codes in names and lore are translated automatically (legacy `&` codes through PowerLib's
-`ColorAPI`; see [Colors](Colors)). Hex codes can be forced
+`ColorAPI`; see [Colors](Messages)). Hex codes can be forced
 with [`hex()`](#hex-colours).
 
 `build()` is intentionally fail-safe — it never returns `null`. A missing material defaults to `STONE`,
@@ -414,7 +414,7 @@ ItemStack item = new ItemBuilder()
         .build();
 ```
 
-See [Colors](Colors) for the full colour syntax.
+See [Colors](Messages) for the full colour syntax.
 
 ---
 
@@ -422,7 +422,7 @@ See [Colors](Colors) for the full colour syntax.
 
 `fromConfig` reads an item definition out of a config section and pre-populates the builder — handy for
 admin-editable GUIs. It accepts either a Bukkit `FileConfiguration` or PowerLib's native `Configuration`
-(see [Configurations](Configurations)):
+(see [Configurations](Configuration)):
 
 ```java
 public ItemBuilder fromConfig(FileConfiguration fileConfiguration, String path);
@@ -650,7 +650,7 @@ Builders return `ItemBuilder` (chainable) unless noted. `build()`, `customHeadBu
 
 ### See also
 
-- [Configurations](Configurations) — driving item definitions from YAML.
+- [Configurations](Configuration) — driving item definitions from YAML.
 - [Inventories](Inventories) — placing built items into menus.
 - [Messages](Messages) — the shared placeholder system.
-- [Colors](Colors) — legacy and hex colour syntax.
+- [Colors](Messages) — legacy and hex colour syntax.
