@@ -1,62 +1,50 @@
-## Welcome!
+## PowerLib
 
-Welcome to the PowerLib wiki! Here you will find a complete set of documentation for the plugin, outlining how to **install**, effectively use, and then **hook** into PowerLib.
+**PowerLib** is a cross-platform development library for Minecraft plugins. It gives you **one API** for **Bukkit/Spigot/Paper**, **BungeeCord** and **Velocity**, so the same code for messages, scheduling, configuration, cross-server messaging and commands runs unchanged on every platform.
 
-The **latest downloads** for the project can be found [on our releases' section](https://github.com/AlbeMiglio/PowerLib/releases/) or on the plugin's SpigotMC homepage (available soon!).
+It is built on top of [Adventure](https://docs.advntr.dev/), targets **Java 17**, and is designed to be either **shaded** into your plugin or run as a **standalone dependency**.
 
-## Requirements
+> **New here?** Start with **[Getting Started](Getting-Started)** to add PowerLib to your project, then jump into any module below.
 
-Before downloading and installing anything, make sure you **meet all the requirements** needed to make anything work correctly.
+---
 
-- Your Minecraft server must be **updated** at least at version **1.7.x**;
-- Your host server must **run** at least **Java 8** or **higher**;
+### Features
 
-## Installation
+| | |
+|---|---|
+| ✉️ **[Messages](Messages)** | One Adventure-based message API. Legacy `&`, hex `&#rrggbb` and **MiniMessage** render identically on Bukkit, Bungee and Velocity. Component-aware placeholders. |
+| ⏱️ **[Scheduler](Scheduler)** | A unified, **Folia-aware** scheduler. `run`, `runLater`, `runTimer`, async variants and `CompletableFuture` helpers — same API on servers and proxies. |
+| 🔗 **[Cross-Server Messaging](Messaging)** | A typed pub/sub facade over plugin messages. Send DTOs proxy↔backend without hand-rolling byte streams. |
+| ⚙️ **[Configuration](Configuration)** | YAML/JSON config with **automatic backfill** — plugin updates add new default keys to existing user files instead of silently breaking them. |
+| 🎁 **[Items](Items)** | A fluent `ItemBuilder` with names, lore, enchants, skulls, persistent data (PDC), custom build steps, and **Nexo**/**ItemsAdder** integration. |
+| 📦 **[Inventories](Inventories)** | `InventoryBuilder` for menus, `PagedInventoryBuilder` for pagination, and the `ComponentBuilder` add-on for 1.20.5+ DataComponents. |
+| ⌨️ **[Commands](Commands)** | A cross-platform command framework: define once, register on Bukkit, Bungee or Velocity. |
+| 🧰 **[Utilities](Utilities)** | Weighted random draws, pairs, JSON helpers, version-safe reflection and update checks. |
 
-1. Download the `PowerLib-x.x.x.jar` file that corresponds to your platform. You can find the latest versions [here](https://github.com/AlbeMiglio/PowerLib/releases/).
-2. Navigate to your plugins **directory**. This is usually `/plugins/`. Then place the PowerLib jar in this directory.
-3. Fully **stop** your server.
-4. **Start** your server **again**.
+### Supported platforms
 
-___
+| Platform | Versions | Artifact |
+|---|---|---|
+| Bukkit / Spigot / Paper | 1.20.4+ (Adventure-backed) | `powerlib-bukkit` |
+| BungeeCord | latest | `powerlib-bungee` |
+| Velocity | 3.x | `powerlib-velocity` |
 
-## Support
+Optional add-on modules: `powerlib-minimessage`, `powerlib-components`, `powerlib-commands-api` + `powerlib-commands-<platform>`. See **[Getting Started](Getting-Started)**.
 
-**Free** support for the project is offered by **AlbeMiglio**, **Pompiere1**, and other members of the **Spigot** and **GitHub** community.
-If you would like support using the plugin, please seek help in the following places. (in order of preference)
+---
 
-#### 1) :book: Wiki
+### Requirements
 
-**Please** make use of the resources available here on GitHub. The entire plugin has proper documentation, and most things are covered and explained here.
+* A server/proxy running **Java 17** or higher.
+* For Bukkit, **Minecraft 1.20.4+** (the library is Adventure-based; the `powerlib-components` module additionally needs **1.20.5+** at runtime).
 
-Please do not be offended if we respond to your question linking back here. It gets really **boring** answering the same questions again and again when answers are readily available on the wiki. 🙂 
+### Support
 
-Please take a look through the [Frequently Asked Questions](https://github.com/AlbeMiglio/PowerLib/wiki/FAQ) page, and any sections which are relevant to your question before seeking support with us directly.
+Before asking, please check the **[Wiki](Home)** and the **[FAQ](FAQ)** — most questions are answered here.
 
-#### 2) :speech_balloon: Discord
+* 💬 **Discord:** https://discord.gg/UMhsCZk
+* 🐛 **Bug reports:** [GitHub Issues](https://github.com/albemiglio/PowerLib/issues) — please confirm the issue is actually PowerLib-related first.
 
-You can join our guild by clicking on the following link or typing it manually into the "Join a Server" window.
+### Credits
 
-https://discord.gg/UMhsCZk
-
-The community Discord Server is a great place to go if you have any unanswered questions or want to chill out and chat with fellow admins and other Spigot users.
-
-There are lots of other people here who can answer any questions!
-
-
-## Bug or Issue Reporting
-
-Before reporting a bug or issue, please make sure that the issue is actually being caused by or related to PowerLib. Please double-check!
-
-If you're unsure, feel free to ask using the above resources **BEFORE** making a report.
-
-#### 1) :octocat: GitHub
-
-Bugs or issues should be reported using the [GitHub Issues tab](https://github.com/AlbeMiglio/PowerLib/issues).
-
-___
-
-## Wiki Credits
-
-:shamrock: We are really grateful to [Luck](https://github.com/lucko/), our Wiki has been **inspired** by most of his plugin's **wiki** ([LuckPerms Available Here](https://github.com/lucko/LuckPerms/)). We haven't found yet any **better choices** as a source of inspiration for our Wiki, and his plugin is as good as its wiki: we **recommend** it! ☘️ 
-
+The structure of this wiki is inspired by [Luck](https://github.com/lucko/)'s excellent [LuckPerms wiki](https://github.com/lucko/LuckPerms/wiki) — a high bar for plugin documentation. ☘️

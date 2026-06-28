@@ -1,22 +1,45 @@
-# Frequently Asked Questions
+# FAQ
 
-This section is still under heavy development. Please be patient.
+Common questions when developing against PowerLib. Always check your console for stack traces first.
 
-**Tip: Always check your console for any errors during startup or whenever something goes wrong!**
+### Which platforms and versions are supported?
 
-***
+Bukkit/Spigot/**Paper 1.20.4+**, **BungeeCord**, and **Velocity 3.x**. PowerLib targets **Java 17**, so your server/proxy must run Java 17 or newer. The `powerlib-components` module additionally needs **Minecraft 1.20.5+** at runtime (it wraps DataComponents).
 
-### 1) Are there any dependencies I have to put on my server to make this lib work?
+### Do I shade PowerLib, or run it as a plugin?
 
-**R:** No, there aren't. This jar is independent: you don't need to download anything else to make it run successfully.
-#
+Both are supported — see **[Getting Started](Getting-Started)**:
 
-### 2) Can I use any older versions without getting errors or bugs?
+* **Shade it** into your plugin if you want a single self-contained jar. Relocate the package to avoid clashes with other shaders.
+* **Depend on it at runtime** (scope `provided`) if PowerLib is installed as its own plugin on the server.
 
-**R:** Well, it depends on how old the related version is. The older it is, the more likely it won't work fine. Major updates may cause some breaks with backwards versions, so it is strongly recommended to keep the plugin updated.
-#
+### My colours show up as literal `&a` / `<red>` text. Why?
 
-### 3) Does it work with version 1.X..?
+You are likely serializing the message as a plain string. Use the **[Messages](Messages)** API (`Message`), which renders legacy `&`, hex `&#rrggbb` and MiniMessage to real Adventure components. The legacy `ColorAPI` component helpers are deprecated for exactly this reason.
 
-**R:** We always try to use methods present in most Bukkit versions; however, sometimes it may not be possible, but we're always adding new compatibilities for both older and newer versions. The tested versions are **1.7.x**-**1.16.x**: if you own one of these, then we're quite sure it will run without any problems. 
-#
+### Does the scheduler support Folia?
+
+Yes. The Bukkit `PowerScheduler` detects Folia at runtime and routes to the region/async schedulers automatically — your code stays the same. See **[Scheduler](Scheduler)**.
+
+### My paginated inventory does nothing when clicked.
+
+`PagedInventoryListener` is **not** registered automatically. Register it once in your `onEnable()`:
+
+```java
+getServer().getPluginManager().registerEvents(new PagedInventoryListener(), this);
+```
+
+See **[Inventories](Inventories)**.
+
+### My cross-server message never arrives on Bukkit.
+
+Plugin messaging on Bukkit requires at least one **online player** to carry the packet — a backend with no players online cannot send. This is a Minecraft limitation, not a PowerLib one. See **[Cross-Server Messaging](Messaging)**.
+
+### Do I need Nexo / ItemsAdder installed to use ItemBuilder?
+
+No. The Nexo and ItemsAdder integrations resolve at runtime and are simply inert when those plugins are absent — `ItemBuilder` works without them. See **[Items](Items)**.
+
+### Where do I get help?
+
+* 💬 Discord: https://discord.gg/UMhsCZk
+* 🐛 Issues: [GitHub Issues](https://github.com/albemiglio/PowerLib/issues)
